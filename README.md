@@ -21,3 +21,6 @@
 [Landscape Genetics](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118525258)
 
 [Genetics and genomics of hybridization](https://www.nature.com/articles/s41576-026-00995-7)
+
+## Linear model books
+Applied Regression Analysis for Empirical Research: Inference, Causality, and Model Choice with GLMMs in R. https://theoreticalecology.github.io/AdvancedRegressionModels/index.html
