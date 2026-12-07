@@ -24,3 +24,7 @@
 
 ## Linear model books
 Applied Regression Analysis for Empirical Research: Inference, Causality, and Model Choice with GLMMs in R. https://theoreticalecology.github.io/AdvancedRegressionModels/index.html
+
+## Statistical modelling
+Tutorial on analyzing dependent data: 
+https://yefeng0920.github.io/Robust_modelling_bio/Script/Expanded_tutorial (also read the article https://www.nature.com/articles/s44358-026-00215-4)
